@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+a.active {
+  background: linear-gradient(to right, #4facfe, #00f2fe); /* blue gradient */
+  color: black ;
+  font-weight: bold;
+}
+
+
